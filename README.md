@@ -2,7 +2,11 @@ Offline learning for [GameSpice Bot](https://github.com/gamespice-platform/bot).
 
 **Status: design only.** Nothing is built yet, so there is no test suite to run and no game vendors it. [docs/design.md](docs/design.md) is the whole content, and there is nothing to install.
 
-## What it is and is not
+## Install / Getting started
+
+Nothing to install: this repository is a design, with no code and no tests yet. Read [docs/design.md](docs/design.md).
+
+## What it does
 
 | It is | It is not |
 | --- | --- |
@@ -21,6 +25,10 @@ Read the family `CLAUDE.md` and the [CLAUDE.md](CLAUDE.md) in this repository fi
 Zee's Games is a collection of games I made on GameSpice, for demonstration and for fun. They show what the platform can do, and they run on live servers you can join. Anybody can create games on GameSpice, and everything in the family is its own repository and can be used separately from the games.
 
 No game uses it yet, because there is no code. The bots in [Zee's Games](https://zeesgames.com) run on [GameSpice Bot](https://github.com/gamespice-platform/bot), and this repository describes the offline step that would feed it. It is built with Claude Code, like the rest of the family. The whole collection is at [zeesgames.com](https://zeesgames.com).
+
+## Documentation
+
+- [`docs/design.md`](docs/design.md): the design, which is the whole content so far.
 
 ## Status
 
